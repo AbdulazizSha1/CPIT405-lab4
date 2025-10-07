@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lab-4 | CPIT-405</title>
+</head>
+
+<body>
+    <div id="form-container">
+        <form action="#" method="GET">
+            <label for="firstname">First Name:</label>
+            <br>
+            <input type="text" id="firstname" name="firstname" placeholder="Enter your first name" required>
+            <br> <br>
+
+            <label for="lastname">Last Name:</label>
+            <br>
+            <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" required>
+            <br> <br>
+
+            <label for="email">Email: </label>
+            <br>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            <br><br>
+
+            <label for="phone">Phone number:</label>
+            <br>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+            <br> <br>
+
+            <label for="make">Make: </label>
+            <br>
+            <select id="make" name="country">
+                <option value="Toyota">Toyota</option>
+                <option value="Honda">Honda</option>
+                <option value="Ford">Ford</option>
+                <option value="Chevrolet">Chevrolet</option>
+            </select>
+            <br><br>
+
+            <label for="model">Model: </label>
+            <br>
+            <input type="text" name="model" id="model" placeholder="Model" required>
+            <br><br>
+
+            <label for="year">Year: </label>
+            <br>
+            <input type="number" name="year" id="year" placeholder="Year" required>
+            <br><br>
+
+            <label for="date">Date: </label>
+            <br>
+            <input type="date" name="date" id="date" required>
+            <br><br>
+
+            <label for="sparepart">Spare Part: </label>
+            <br>
+            <input type="text" name="sparepart" id="sparepart" placeholder="Enter the spare part you need" required>
+            <br><br>
+
+            <label for="quantity">Quantity: </label>
+            <br>
+            <input type="number" name="quantity" id="quantity"
+                placeholder="Enter the quantity of the spare part you need" required>
+            <br><br>
+
+            <label for="comments">Comments: </label>
+            <br>
+            <textarea name="comments" id="comments" cols="80" rows="10" placeholder="Enter your comments"></textarea>
+            <br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+
+</html>
